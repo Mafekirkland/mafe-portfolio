@@ -16,6 +16,9 @@ window.MAFE = {
   ],
   // Covers come from her video stills. lang only where the video's on-screen text shows it.
   videos: [
+    { img: "img/v-epii-drop.jpg", src: "vid/epii-drop.mp4", en: "epii morning skincare", es: "Skincare de mañana con epii", c: ["beauty"], lang: "EN" },
+    { img: "img/v-epii-cream.jpg", src: "vid/epii-cream.mp4", en: "epii night cream", es: "Crema de noche epii", c: ["beauty"], lang: "EN" },
+    { img: "img/v-ubioska.jpg", src: "vid/ubioska.mp4", en: "UBIOSKA vitamins", es: "Vitaminas UBIOSKA", c: ["unbox"], lang: "EN" },
     { img: "img/v-unbox.jpg", src: "vid/unbox.mp4", cloud: "https://res.cloudinary.com/vsqztfkp/video/upload/v1792359301/copy_0EF99309-BC08-4A89-9F91-CCEECC418FA6.mov", en: "Skincare unboxing", es: "Unboxing de skincare", c: ["beauty", "unbox"] },
     { img: "img/v-tallow.jpg", src: "vid/tallow.mp4", cloud: "https://res.cloudinary.com/vsqztfkp/video/upload/v1792359290/c516ac8138a849f8b78dabe3c9b3362f.mov", en: "Skincare product demo", es: "Demo de producto", c: ["beauty", "unbox"], lang: "ES" },
     { img: "img/v-tryon.jpg", cloud: "https://res.cloudinary.com/vsqztfkp/video/upload/v1792359296/4fb6671e929d4b00adf561eb0ca95e29.mov", en: "Skincare try-on & benefits", es: "Prueba de skincare y beneficios", c: ["beauty", "unbox"] },
